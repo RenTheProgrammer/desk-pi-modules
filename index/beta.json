@@ -1,6 +1,6 @@
 {
   "channel": "beta",
-  "serial": 1796762748,
+  "serial": 1796767711,
   "modules": [
     {
       "id": "hello",
@@ -9,6 +9,7 @@
       "category": "utilities",
       "description": "The test fixture module: it calls each host import.",
       "tone": null,
+      "icon": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"#000\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M21 11.5a8.4 8.4 0 0 1-9 8.4 9 9 0 0 1-3.8-.8L3 21l1.9-5.2A8.4 8.4 0 0 1 12 3a8.4 8.4 0 0 1 9 8.5z\"/><path d=\"M8.5 13a4 4 0 0 0 7 0\"/></svg>\n",
       "versions": [
         {
           "version": "0.1.0",
@@ -28,7 +29,36 @@
             "notifications": true,
             "global_pill": false,
             "coarse_location": false
-          }
+          },
+          "tiles": []
+        },
+        {
+          "version": "0.1.1",
+          "api": "1",
+          "min_os": null,
+          "url": "packages/hello/hello-0.1.1.deskmod",
+          "sha256": "1d71cd4b96b363f9b4d3fdb74f9e6aff8aa5acb88f5258ba5a7762a172b46da8",
+          "size": 40257,
+          "permissions": {
+            "hosts": [
+              "example.test",
+              "user_address"
+            ],
+            "secrets": [
+              "token"
+            ],
+            "notifications": true,
+            "global_pill": false,
+            "coarse_location": false
+          },
+          "tiles": [
+            {
+              "kind": "hello",
+              "sizes": [
+                "1x1"
+              ]
+            }
+          ]
         }
       ]
     }
