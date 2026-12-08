@@ -1,0 +1,36 @@
+{
+  "channel": "beta",
+  "serial": 1796762748,
+  "modules": [
+    {
+      "id": "hello",
+      "name": "Hello",
+      "author": "desk-pi",
+      "category": "utilities",
+      "description": "The test fixture module: it calls each host import.",
+      "tone": null,
+      "versions": [
+        {
+          "version": "0.1.0",
+          "api": "1",
+          "min_os": null,
+          "url": "packages/hello/hello-0.1.0.deskmod",
+          "sha256": "58f78febf4fe63fa0c5f90e3af4b9e81afa6df5c753a41293227b3db34a94daa",
+          "size": 39991,
+          "permissions": {
+            "hosts": [
+              "example.test",
+              "user_address"
+            ],
+            "secrets": [
+              "token"
+            ],
+            "notifications": true,
+            "global_pill": false,
+            "coarse_location": false
+          }
+        }
+      ]
+    }
+  ]
+}
