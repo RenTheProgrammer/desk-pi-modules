@@ -1,6 +1,6 @@
 {
   "channel": "beta",
-  "serial": 1796767711,
+  "serial": 1796926840,
   "modules": [
     {
       "id": "hello",
@@ -58,6 +58,39 @@
                 "1x1"
               ]
             }
+          ]
+        },
+        {
+          "version": "0.1.2",
+          "api": "1",
+          "min_os": null,
+          "url": "packages/hello/hello-0.1.2.deskmod",
+          "sha256": "e93846b1f4b0c7f3d857d86c2b6612fa6d68540ec64f0f40ea4d02306d6770cb",
+          "size": 45547,
+          "permissions": {
+            "hosts": [
+              "example.test",
+              "user_address"
+            ],
+            "secrets": [
+              "token"
+            ],
+            "notifications": true,
+            "global_pill": false,
+            "coarse_location": false
+          },
+          "tiles": [
+            {
+              "kind": "hello",
+              "sizes": [
+                "1x1",
+                "2x1"
+              ]
+            }
+          ],
+          "setup": [
+            "address",
+            "token"
           ]
         }
       ]
