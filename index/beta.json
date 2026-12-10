@@ -1,7 +1,42 @@
 {
   "channel": "beta",
-  "serial": 1796936882,
+  "serial": 1796937015,
   "modules": [
+    {
+      "id": "calendar",
+      "name": "Calendar",
+      "author": "desk-pi",
+      "category": "productivity",
+      "description": "Today's date and the month at a glance.",
+      "tone": "#a9d4ff",
+      "icon": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"#000\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M8 2v4M16 2v4M3 10h18M5 4h14a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2z\"/></svg>\n",
+      "versions": [
+        {
+          "version": "1.0.0",
+          "api": "1",
+          "min_os": null,
+          "url": "packages/calendar/calendar-1.0.0.deskmod",
+          "sha256": "004d904ec6e6048a7205bf2a20b086592970a61d1f258f93d669cf04ace80e22",
+          "size": 56990,
+          "permissions": {
+            "hosts": [],
+            "secrets": [],
+            "notifications": false,
+            "global_pill": false,
+            "coarse_location": false
+          },
+          "tiles": [
+            {
+              "kind": "calendar",
+              "sizes": [
+                "2x2",
+                "2x1"
+              ]
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "hello",
       "name": "Hello",
