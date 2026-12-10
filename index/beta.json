@@ -1,6 +1,6 @@
 {
   "channel": "beta",
-  "serial": 1796926840,
+  "serial": 1796936882,
   "modules": [
     {
       "id": "hello",
@@ -91,6 +91,48 @@
           "setup": [
             "address",
             "token"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "timer",
+      "name": "Timer & stopwatch",
+      "author": "desk-pi",
+      "category": "utilities",
+      "description": "A countdown timer that flashes the screen when it ends, and a stopwatch with laps.",
+      "tone": "#ffaaa1",
+      "icon": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"#000\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M10 2h4M12 14l3-3M12 22a8 8 0 1 0 0-16 8 8 0 0 0 0 16z\"/></svg>\n",
+      "versions": [
+        {
+          "version": "1.0.0",
+          "api": "1",
+          "min_os": null,
+          "url": "packages/timer/timer-1.0.0.deskmod",
+          "sha256": "0287472d021393178d9efa53c5db8868d131406548fba9ab334c98e65ad55ad2",
+          "size": 110176,
+          "permissions": {
+            "hosts": [],
+            "secrets": [],
+            "notifications": true,
+            "global_pill": false,
+            "coarse_location": false
+          },
+          "tiles": [
+            {
+              "kind": "timer",
+              "sizes": [
+                "2x1",
+                "1x1"
+              ]
+            },
+            {
+              "kind": "stopwatch",
+              "sizes": [
+                "1x1",
+                "2x1"
+              ]
+            }
           ]
         }
       ]
