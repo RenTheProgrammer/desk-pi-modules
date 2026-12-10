@@ -1,6 +1,6 @@
 {
   "channel": "stable",
-  "serial": 1796937100,
+  "serial": 1796942280,
   "modules": [
     {
       "id": "calendar",
@@ -18,6 +18,30 @@
           "url": "packages/calendar/calendar-1.0.0.deskmod",
           "sha256": "004d904ec6e6048a7205bf2a20b086592970a61d1f258f93d669cf04ace80e22",
           "size": 56990,
+          "permissions": {
+            "hosts": [],
+            "secrets": [],
+            "notifications": false,
+            "global_pill": false,
+            "coarse_location": false
+          },
+          "tiles": [
+            {
+              "kind": "calendar",
+              "sizes": [
+                "2x2",
+                "2x1"
+              ]
+            }
+          ]
+        },
+        {
+          "version": "1.1.0",
+          "api": "1",
+          "min_os": null,
+          "url": "packages/calendar/calendar-1.1.0.deskmod",
+          "sha256": "00b2f22de49f028aa2c3d09a9c7e99075b3e94494bc8095305bb9b9339ceb6aa",
+          "size": 70363,
           "permissions": {
             "hosts": [],
             "secrets": [],
@@ -146,6 +170,37 @@
           "url": "packages/timer/timer-1.0.0.deskmod",
           "sha256": "0287472d021393178d9efa53c5db8868d131406548fba9ab334c98e65ad55ad2",
           "size": 110176,
+          "permissions": {
+            "hosts": [],
+            "secrets": [],
+            "notifications": true,
+            "global_pill": false,
+            "coarse_location": false
+          },
+          "tiles": [
+            {
+              "kind": "timer",
+              "sizes": [
+                "2x1",
+                "1x1"
+              ]
+            },
+            {
+              "kind": "stopwatch",
+              "sizes": [
+                "1x1",
+                "2x1"
+              ]
+            }
+          ]
+        },
+        {
+          "version": "1.1.0",
+          "api": "1",
+          "min_os": null,
+          "url": "packages/timer/timer-1.1.0.deskmod",
+          "sha256": "bab46d6c4ad8b8e630250842cc2416678b6cf31c1037759c37b4b8d5616ec31a",
+          "size": 134146,
           "permissions": {
             "hosts": [],
             "secrets": [],
