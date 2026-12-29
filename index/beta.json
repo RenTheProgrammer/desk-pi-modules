@@ -1,6 +1,6 @@
 {
   "channel": "beta",
-  "serial": 1798563752,
+  "serial": 1798581397,
   "modules": [
     {
       "id": "calendar",
@@ -184,7 +184,8 @@
           "setup": [
             "address",
             "token"
-          ]
+          ],
+          "yanked": true
         }
       ]
     },
