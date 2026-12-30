@@ -1,6 +1,7 @@
 {
   "channel": "beta",
-  "serial": 1798581397,
+  "serial": 1798657936,
+  "backend": "https://rhrypjyrgseancjfwgxq.supabase.co/functions/v1/report",
   "modules": [
     {
       "id": "calendar",
