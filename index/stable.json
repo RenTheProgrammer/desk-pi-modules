@@ -1,6 +1,7 @@
 {
   "channel": "stable",
-  "serial": 1798581734,
+  "serial": 1798658012,
+  "backend": "https://rhrypjyrgseancjfwgxq.supabase.co/functions/v1/report",
   "modules": [
     {
       "id": "calendar",
